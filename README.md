@@ -49,21 +49,28 @@
   </a>
 </p>
 
-## 🚀 What's New in v0.8.9
+## 🚀 What's New in v0.9.0-rc1
 
-- **Chat Projects:** Organize conversations with shared instructions and reference files.
-- **Account protection:** Register passkeys, change your email, and manage stronger account security controls.
-- **Agent Channels (beta):** Connect Agents to Slack with linked accounts, approvals, and feedback.
-- **Background Responses:** Save, review, cancel, and recover Agent API responses independently of a chat connection.
-- **SDK-backed Agents (experimental):** Register local or remote runtimes with authorized host-tool access.
-- **Tools and prompts:** Use MCP Apps, deferred Tool Search, clearer approvals, and Langfuse prompts in the catalog and Agent instructions.
-- **BYOM (highly experimental):** Enroll personal machines, select per-chat workspaces, copy attachments, and track pull requests.
-- **Agent controls:** Answer inline Ask User questions and follow resumable background Subagents with clearer task progress.
-- **Models:** Added Gemini 4 Hydrogen, GPT-6.1 Terra, Claude Fable 5.2, GPT Image 2.6 Sunburst/Flare, and restricted-access Mythos 5.2/GPT-6 Cyber.
-- **UI polish:** Deployment themes, chat controls, notifications, right-to-left layouts, restored drafts, thinking settings, and Read Aloud.
-- **Performance and security:** Faster chat loading, fewer composer re-renders, Node.js security updates, and stronger auth, file, and tool safeguards.
+- Unified Automations workspace, with opt-in schedules that continue an existing chat
+- Agent Channels (beta) adds live Slack replies, Slack file reading, a workspace routing table, and Discord slash commands
+- Run an agent on a remote agent that speaks the A2A protocol, or use one as a subagent
+- Marketplace v2 for prompts, skills, MCP servers, and agents, with agent categories set in `librechat.yaml`
+- Opt-in Artifact Library with editing, saved versions, and optional public links and React artifacts
+- Install skills from public GitHub repositories, or opt in to skills that agents improve under review
+- Projects open beside chat, with opt-in sharing of projects and read-only chats; My Files adds Trash and restore
+- Conversation imports accept ZIP exports, show a preview, and run in the background
+- Conversation Playground edits chat history without calling a model
+- Session rail for Subagents and background work, grouped approval cards, and opt-in session handoffs
+- Redesigned Insights with opt-in item usage, full-page prompt editors, and an Integrations tab
+- Opt-in Content Credentials (C2PA) and visible watermarks for generated images
+- Claude Opus 5.6 and Sonnet 5.6, GPT-6.3 Astra, GPT-6.2 Astra and Sol, Gemini 4 Carbon and Neon, Gemini Helium, plus Claude Fable on Bedrock and Vertex AI
+- Agent API adds file inputs, downloads of generated files, stored completions, and background Responses on standalone MongoDB
+- Experimental SDK Agents gain host model and file adapters; highly experimental BYOM adds linked worktree tools
+- Embeddable React chat panel, transcript recovery, and tool rendering in `@librechat/chat`
 
-Read the [full v0.8.9 changelog](https://www.librechat.ai/changelog/v0.8.9).
+Before upgrading, read which settings saved in the admin panel now need an entry in `librechat.yaml`: [Config v1.3.20](https://www.librechat.ai/changelog/config_v1.3.20#settings-saved-in-the-admin-panel).
+
+Read the [full v0.9.0-rc1 changelog](https://www.librechat.ai/changelog/v0.9.0-rc1).
 
 # ✨ Features
 
