@@ -6139,5 +6139,11 @@
   "com_ui_slack_no_agents": "Connect an agent to this workspace to route channels.",
   "com_ui_slack": "Slack",
   "com_ui_slack_origin_named": "Slack · #{{0}}",
-  "com_ui_open_in_slack": "Open in Slack"
+  "com_ui_open_in_slack": "Open in Slack",
+  "com_error_attachment_text_limit": "“{{filename}}” contains too much text to send. Split it into smaller files or upload only the relevant rows.",
+  "com_ui_attachment_exclude": "Exclude from future messages",
+  "com_ui_attachment_include": "Include in future messages",
+  "com_ui_attachment_excluded": "Excluded from future messages. The original file is still available.",
+  "com_ui_attachment_rejected": "Skipped after a size rejection. Upload a smaller file or choose which files to include.",
+  "com_ui_attachment_update_failed": "Could not change the attachment. Please try again."
 }
