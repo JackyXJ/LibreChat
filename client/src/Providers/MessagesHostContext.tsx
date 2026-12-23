@@ -41,6 +41,7 @@ import DeleteDialog from '~/components/Chat/Messages/DeleteDialog';
 import MessageAudio from '~/components/Chat/Messages/MessageAudio';
 import MessageUsage from '~/components/Chat/Input/TokenUsage/Turn';
 import { useFileMapContext } from '~/Providers/FileMapContext';
+import Files from '~/components/Chat/Messages/Content/Files';
 import { useScreenshot } from '~/hooks/ScreenshotContext';
 import { useAgentsMapContext } from './AgentsMapContext';
 import { getSessionPrincipal } from '~/utils/session';
@@ -184,6 +185,7 @@ export const appMessagesHost: MessagesHost = {
   useGetAddedConvo,
   useStreamedAttachments,
   useMessageFeedback: useAppMessageFeedback,
+  renderFiles: (message) => <Files message={message} />,
   renderMessageAudio: (props) => <AppMessageAudio {...props} />,
   renderMessageUsage: (props) => <MessageUsage {...props} />,
   useScreenshotTarget: () => useScreenshot().screenshotTargetRef,
