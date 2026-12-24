@@ -32,6 +32,7 @@ jest.mock('@librechat/api', () => ({
   createAgentTriggerIngressHandlers: () => ({ enqueueEvent: jest.fn(), getEvent: jest.fn() }),
   createMessageFilterPii: () => mockStep('pii'),
   createRunAdmission: (...args) => jest.requireActual('@librechat/api').createRunAdmission(...args),
+  createRunIngress: (...args) => jest.requireActual('@librechat/api').createRunIngress(...args),
   createRemoteModeration: () => mockStep('moderation'),
   createStoredToolContinuation: () => mockStep('continue'),
   createStoredChatReader: () => mockStep('stored'),
