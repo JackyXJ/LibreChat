@@ -53,6 +53,7 @@ export function createConfig(
     hook,
     stable,
   }: Setup,
+  runHost?: { url: string; webUrl: string; tokenFile: string },
 ): Record<string, unknown> {
   const { host } = new URL(urls.mcp);
   const server = (path: string, headers?: Record<string, string>) => ({
@@ -128,6 +129,7 @@ export function createConfig(
     },
     endpoints: {
       agents: {
+        ...(runHost && { host: runHost }),
         capabilities: [
           'deferred_tools',
           'subagents',

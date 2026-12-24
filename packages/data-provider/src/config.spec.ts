@@ -5060,3 +5060,27 @@ describe('A2A serving configuration', () => {
     expect(BASE_ONLY_CONFIG_PATHS).toContain('endpoints.agents.remoteApi.a2a');
   });
 });
+
+describe('endpoints.agents.host', () => {
+  const host = {
+    url: 'http://agent-host:3081',
+    webUrl: 'http://librechat:3080',
+    tokenFile: '/run/secrets/agent-host-token',
+  };
+  const parse = (value?: unknown) =>
+    configSchema.safeParse({ version: '1.0', endpoints: { agents: { host: value } } });
+
+  it('is optional and complete when it is set', () => {
+    expect(parse().success).toBe(true);
+    expect(parse(host).data?.endpoints?.agents?.host).toEqual(host);
+  });
+
+  it.each([
+    ['url', { ...host, url: 'agent-host' }],
+    ['webUrl', { ...host, webUrl: undefined }],
+    ['tokenFile', { ...host, tokenFile: '' }],
+    ['an unknown field', { ...host, token: 'in the file by mistake' }],
+  ])('is refused over %s', (_field, value) => {
+    expect(parse(value).success).toBe(false);
+  });
+});
