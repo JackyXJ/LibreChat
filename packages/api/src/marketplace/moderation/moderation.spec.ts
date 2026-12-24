@@ -54,6 +54,8 @@ function app() {
   api.use(
     '/api/marketplace',
     createMarketplaceRouter({
+      updatePermissions: async () => ({ errors: [] }),
+      getAppConfig: async () => undefined,
       ...methods,
       getUserPrincipals: async () => [],
       hasCapability: async () => moderator,
