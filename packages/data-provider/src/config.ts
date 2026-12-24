@@ -7568,6 +7568,7 @@ export type TProviderSchema =
 export enum KnownEndpoints {
   anyscale = 'anyscale',
   apipie = 'apipie',
+  clod = 'clod',
   cohere = 'cohere',
   fireworks = 'fireworks',
   deepseek = 'deepseek',
@@ -7613,6 +7614,7 @@ export const alternateName = {
   [EModelEndpoint.custom]: 'Custom',
   [EModelEndpoint.bedrock]: 'AWS Bedrock',
   [KnownEndpoints.lemonade]: 'AMD Lemonade',
+  [KnownEndpoints.clod]: 'CLōD',
   [KnownEndpoints.ollama]: 'Ollama',
   [KnownEndpoints.deepseek]: 'DeepSeek',
   [KnownEndpoints.moonshot]: 'Moonshot',
